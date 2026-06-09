@@ -1,0 +1,72 @@
+.subscribe-button{
+  background-color:rgb(199, 36, 36);
+  color:white; 
+  border:none;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 2px;
+  cursor:pointer;
+  margin-right: 5px;
+  transition: opacity 0.3s;
+  vertical-align:top;
+ }
+
+ .subscribe-button:hover{
+  opacity: 0.8;
+ }
+
+ .subscribe-button:active{
+   opacity:0.5
+ }
+
+ .join-button{
+  background-color:white;
+  color:rgb(17, 87, 207);
+  border-radius: 2px;
+  border-style:solid;
+  border-width: 1px;
+  border-color:rgb(17,87,207);
+  cursor:pointer;
+  margin-right: 5px;
+  transition:background-color 0.2s,
+  color 0.2s;
+  padding-top:9px;
+  padding-bottom:9px;
+  padding-left: 16px;
+  padding-right: 16px;
+ }
+
+ .join-button:hover{
+   background-color:rgb(17, 87, 207);
+   color:white;
+
+ }
+ .join-button:active{
+   opacity:0.6
+
+ }
+
+.twitter-button{
+ background-color: rgb(21, 140, 232);
+ color:white;
+ border-radius: 15px;
+ font-weight:bold;
+ border:none;
+ cursor:pointer;
+ transition:box-shadow 1s;
+ padding-top:9px;
+ padding-bottom:9px;
+ padding-left: 16px;
+ padding-right: 16px;
+}
+
+.twitter-button:hover{
+ box-shadow: 5px 5px 10px rgba(0 ,0
+ ,0 ,0.15)
+}
+
+.twitter-button:active{
+ opacity:0.6
+}
