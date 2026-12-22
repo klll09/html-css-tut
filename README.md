@@ -1,1 +1,1 @@
-html css tut practice
+this is a html css tutorial that teaches basics.
